@@ -7,3 +7,19 @@ Mediums is a clone of the "Medium" website where users can share paranormal stor
 * Only certain privileges are allowed to logged in users:
   * Users can create stories.
   * Users can comment on other stories.
+
+## 2. Stories
+* Non-logged users can only view Stories.
+* Logged in users can:
+  * Create Stories.
+  * View their Stories.
+  * Edit their stories.
+  * Delete their stories.
+
+## 3. Comments
+* Non-logged users can only view comments on stories.
+* Logged in users can:
+  * Comment on other their and others stories.
+  * View others comments.
+  * Edit their own comments.
+  * Delete their own comments.
