@@ -13,7 +13,7 @@ Mediums is a clone of the "Medium" website where users can share paranormal stor
 * Non-logged users can only view Stories.
 * Logged in users can:
   * Create Stories.
-   * Can add image to include in the picture.
+  * Can add an image to include in their Stories.
   * View their Stories.
   * Edit their stories.
   * Delete their stories.
