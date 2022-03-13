@@ -38,3 +38,14 @@ This is a paranormal clone of [Medium](https://medium.com/). Access the [Mediums
 
     * `"proxy": "http://localhost:5000"`
 
+7. Create Database, Migrate, and Seed models.
+
+    * `npx dotenv sequelize db:create`
+    * `npx dotenv sequelize db:migrate`
+    * `npx dotenv sequelize db:seed:all`
+
+8. Start the services in the backend directory.
+
+    * npm start
+
+9. Start the services in the frontend directory, which should open the project in your default browser. If not, navigate to [http://localhost:3000](http://localhost:3000)
