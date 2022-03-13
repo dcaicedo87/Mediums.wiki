@@ -23,5 +23,4 @@ Mediums is a clone of the "Medium" website where users can share paranormal stor
 * Logged in users can:
   * Comment on other their and others stories.
   * View others comments.
-  * Edit their own comments.
-  * Delete their own comments.
+  * Delete their own comment.
