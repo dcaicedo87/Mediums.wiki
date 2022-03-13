@@ -34,5 +34,5 @@ This is a paranormal clone of [Medium](https://medium.com/). Access the [Mediums
 
 5. Enter your username and paassword information into your .env file along with your desired database name, a secured combination of characters for your JWT_SECRET, and your design PORT (preferably 5000).
 
-
+6. Add the following proxy to your package.json file with your frontend directory, replacing or keeping the 5000 port to match your PORT configuration found in your .env file.
 
