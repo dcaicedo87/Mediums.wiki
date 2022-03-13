@@ -48,4 +48,16 @@ This is a paranormal clone of [Medium](https://medium.com/). Access the [Mediums
 
     * npm start
 
-9. Start the services in the frontend directory, which should open the project in your default browser. If not, navigate to [http://localhost:3000](http://localhost:3000)
+9. Start the services in the frontend directory, which should open the project in your default browser. If not, navigate to [http://localhost:3000](http://localhost:3000).
+
+    * `npm start`
+
+10. You can use the Demo user or create an account to begin using **Mediums**
+
+# Features
+***
+Logged in users can perform the following actions.
+
+    * Add/View/Edit/Delete Stories
+    * Add/View/Delete Comments
+
