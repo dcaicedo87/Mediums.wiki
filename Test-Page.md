@@ -20,7 +20,7 @@ This is a paranormal clone of [Medium](https://medium.com/). Access the [Mediums
 # Getting Started
 ***
 1.  Clone this repo.
-**  `git clone git@github.com:dcaicedo87/Mediums.git`
+* * `git clone git@github.com:dcaicedo87/Mediums.git`
 
 
 
