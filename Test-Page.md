@@ -21,7 +21,8 @@ This is a paranormal clone of [Medium](https://medium.com/). Access the [Mediums
 ***
 
 1.  Clone this repo.
-  * `git clone git@github.com:dcaicedo87/Mediums.git`
+
+    * `git clone git@github.com:dcaicedo87/Mediums.git`
 
 2. Install dependencies from the root directory.
 
