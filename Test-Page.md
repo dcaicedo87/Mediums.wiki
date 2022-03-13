@@ -7,4 +7,4 @@ This is a paranormal clone of [Medium](https://medium.com/). Access the [Mediums
 
 # Technologies Used
 ***
-![stuff](https://github.com/vscode-icons/vscode-icons/issues/354)
+![stuff](https://raw.githubusercontent.com/voodootikigod/logo.js/master/js.png)
