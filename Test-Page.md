@@ -36,3 +36,5 @@ This is a paranormal clone of [Medium](https://medium.com/). Access the [Mediums
 
 6. Add the following proxy to your package.json file with your frontend directory, replacing or keeping the 5000 port to match your PORT configuration found in your .env file.
 
+    * `"proxy": "http://localhost:5000"`
+
