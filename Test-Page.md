@@ -7,4 +7,17 @@ This is a paranormal clone of [Medium](https://medium.com/). Access the [Mediums
 
 # Technologies Used
 ***
-![stuff](https://raw.githubusercontent.com/voodootikigod/logo.js/master/js.png)
+* JavaScript
+* React
+* Redux
+* Express
+* Sequelize
+* Node
+* PostgresSQL
+* HTML/CSS
+* Visual Studio Code
+
+# Getting Started
+***
+
+
